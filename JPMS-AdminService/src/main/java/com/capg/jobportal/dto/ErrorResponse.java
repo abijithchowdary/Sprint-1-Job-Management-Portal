@@ -6,7 +6,7 @@ import java.time.LocalDateTime;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: ApplicationStats
  * DESCRIPTION:
  * This DTO represents aggregated statistics of job applications

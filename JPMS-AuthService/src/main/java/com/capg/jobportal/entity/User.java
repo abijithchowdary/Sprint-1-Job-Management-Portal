@@ -20,7 +20,7 @@ import jakarta.persistence.Table;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: User
  * DESCRIPTION:
  * This entity represents the "users" table in the database.

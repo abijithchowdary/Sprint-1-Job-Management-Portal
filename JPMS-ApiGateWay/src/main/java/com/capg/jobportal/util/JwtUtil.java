@@ -13,7 +13,7 @@ import java.util.Date;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR  : Billa Abijith Chowdary
  * CLASS: JwtUtil
  * DESCRIPTION:
  * This utility class provides functionality for handling JWT

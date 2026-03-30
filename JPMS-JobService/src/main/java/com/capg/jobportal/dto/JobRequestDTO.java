@@ -6,7 +6,7 @@ import java.time.LocalDate;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: JobRequestDTO
  * DESCRIPTION:
  * This DTO is used to capture job-related input data from clients

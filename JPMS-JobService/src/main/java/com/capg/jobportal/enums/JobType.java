@@ -2,7 +2,7 @@ package com.capg.jobportal.enums;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * ENUM: JobType
  * DESCRIPTION:
  * This enum defines different types of job employment categories

@@ -3,7 +3,7 @@ package com.capg.jobportal.dto;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: AuthResponse
  * DESCRIPTION:
  * This DTO represents the response returned after successful

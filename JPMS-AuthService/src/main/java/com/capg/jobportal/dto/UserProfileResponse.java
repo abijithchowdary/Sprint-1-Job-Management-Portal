@@ -5,7 +5,7 @@ import com.capg.jobportal.entity.User;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: UserProfileResponse
  * DESCRIPTION:
  * This DTO represents user profile details returned to the client.

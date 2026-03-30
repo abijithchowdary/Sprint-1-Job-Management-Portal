@@ -21,7 +21,7 @@ import io.swagger.v3.oas.annotations.Hidden;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: InternalAuthController
  * DESCRIPTION:
  * This controller provides internal APIs for user management

@@ -4,7 +4,7 @@ package com.capg.jobportal.enums;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * ENUM: ApplicationStatus
  * DESCRIPTION:
  * This enum represents the different stages of a job application

@@ -7,7 +7,7 @@ import jakarta.validation.constraints.Size;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: LoginRequest
  * DESCRIPTION:
  * This DTO is used to capture user credentials during the login

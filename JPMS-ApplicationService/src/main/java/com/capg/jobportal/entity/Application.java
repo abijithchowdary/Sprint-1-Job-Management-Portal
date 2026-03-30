@@ -9,7 +9,7 @@ import com.capg.jobportal.enums.ApplicationStatus;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: Application
  * DESCRIPTION:
  * This entity represents the "applications" table in the database.

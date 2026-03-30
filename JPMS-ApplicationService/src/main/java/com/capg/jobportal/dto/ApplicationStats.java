@@ -3,7 +3,7 @@ package com.capg.jobportal.dto;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: ApplicationStats
  * DESCRIPTION:
  * This DTO represents aggregated statistics of job applications.

@@ -14,7 +14,7 @@ import java.util.List;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * INTERFACE: AuthServiceClient
  * DESCRIPTION:
  * This Feign client enables communication between the Admin

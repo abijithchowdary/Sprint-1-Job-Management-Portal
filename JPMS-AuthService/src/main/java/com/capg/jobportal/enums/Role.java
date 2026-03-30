@@ -3,7 +3,7 @@ package com.capg.jobportal.enums;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * ENUM: Role
  * DESCRIPTION:
  * This enum represents different types of user roles in the system.

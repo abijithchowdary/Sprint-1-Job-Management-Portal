@@ -8,7 +8,7 @@ import com.capg.jobportal.enums.ApplicationStatus;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: RecruiterApplicationResponse
  * DESCRIPTION:
  * This DTO represents application details specifically for

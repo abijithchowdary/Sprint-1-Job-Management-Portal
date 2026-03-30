@@ -9,7 +9,7 @@ import com.capg.jobportal.dto.ApplicationStats;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * INTERFACE: AdminAppClient
  * DESCRIPTION:
  * This Feign client is used for inter-service communication with

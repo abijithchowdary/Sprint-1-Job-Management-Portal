@@ -6,7 +6,7 @@ import jakarta.validation.constraints.NotNull;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR:Billa Abijith Chowdary
  * CLASS: StatusUpdateRequest
  * DESCRIPTION:
  * This DTO is used to update the status of a job application

@@ -3,7 +3,7 @@ package com.capg.jobportal.enums;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * ENUM: UserStatus
  * DESCRIPTION:
  * This enum represents the current status of a user account.

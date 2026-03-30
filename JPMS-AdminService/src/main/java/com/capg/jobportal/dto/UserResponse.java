@@ -4,7 +4,7 @@ package com.capg.jobportal.dto;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: UserResponse
  * DESCRIPTION:
  * This DTO represents user information returned to the client

@@ -5,7 +5,7 @@ import java.time.LocalDate;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: JobClientResponse
  * DESCRIPTION:
  * This DTO represents job details received from the Job Service

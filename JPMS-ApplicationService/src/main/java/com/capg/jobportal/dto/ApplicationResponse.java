@@ -9,7 +9,7 @@ import com.capg.jobportal.enums.ApplicationStatus;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: ApplicationResponse
  * DESCRIPTION:
  * This DTO represents the response data for a job application.

@@ -7,7 +7,7 @@ import java.time.LocalDateTime;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: JobResponseDTO
  * DESCRIPTION:
  * This DTO is used to send job-related data from the backend to

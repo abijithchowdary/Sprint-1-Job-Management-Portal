@@ -21,7 +21,7 @@ import jakarta.persistence.Table;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: Job
  * DESCRIPTION:
  * This entity represents the "jobs" table in the database.

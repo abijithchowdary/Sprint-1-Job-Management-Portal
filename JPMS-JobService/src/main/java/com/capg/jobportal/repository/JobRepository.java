@@ -17,7 +17,7 @@ import com.capg.jobportal.enums.JobType;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * INTERFACE: JobRepository
  * DESCRIPTION:
  * This repository interface provides database access operations

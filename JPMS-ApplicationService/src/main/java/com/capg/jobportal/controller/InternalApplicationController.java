@@ -23,7 +23,7 @@ import io.swagger.v3.oas.annotations.Hidden;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: InternalApplicationController
  * DESCRIPTION:
  * This controller provides internal APIs for application-related

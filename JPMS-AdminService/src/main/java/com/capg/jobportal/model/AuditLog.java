@@ -7,7 +7,7 @@ import java.time.LocalDateTime;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: AuditLog
  * DESCRIPTION:
  * This entity represents the "audit_logs" table in the database.

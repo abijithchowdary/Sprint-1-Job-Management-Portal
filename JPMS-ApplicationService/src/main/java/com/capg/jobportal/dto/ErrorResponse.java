@@ -6,7 +6,7 @@ import java.time.LocalDateTime;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: ErrorResponse
  * DESCRIPTION:
  * This DTO provides a standardized structure for returning

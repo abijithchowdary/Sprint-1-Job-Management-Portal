@@ -3,7 +3,7 @@ package com.capg.jobportal.enums;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * ENUM: JobStatus
  * DESCRIPTION:
  * This enum represents the lifecycle status of a job posting

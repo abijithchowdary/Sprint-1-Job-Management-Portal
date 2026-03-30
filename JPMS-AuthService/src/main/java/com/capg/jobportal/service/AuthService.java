@@ -27,7 +27,7 @@ import com.capg.jobportal.util.CloudinaryUtil;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: AuthService
  * DESCRIPTION:
  * This service handles all authentication-related operations such as

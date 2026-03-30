@@ -5,7 +5,7 @@ import java.time.LocalDateTime;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: ErrorResponse
  * DESCRIPTION:
  * This DTO (Data Transfer Object) represents a standardized error

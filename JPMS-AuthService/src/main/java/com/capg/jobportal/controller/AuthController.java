@@ -26,7 +26,7 @@ import io.swagger.v3.oas.annotations.tags.Tag;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * CLASS: AuthController
  * DESCRIPTION:
  * This controller handles all authentication-related APIs including:
@@ -203,5 +203,11 @@ public class AuthController {
         logger.info("Profile fetched successfully for user [{}]", userId);
 
         return new ResponseEntity<>(response, HttpStatus.OK);
+    }
+    
+    
+    public void testSonalLint() {
+    	String s = null;
+    	System.out.println(s.length());
     }
 }

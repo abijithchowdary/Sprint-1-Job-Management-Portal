@@ -11,7 +11,7 @@ import com.capg.jobportal.dto.JobClientResponse;
 
 /*
  * ================================================================
- * AUTHOR: Kushagra Varshney
+ * AUTHOR: Billa Abijith Chowdary
  * INTERFACE: JobServiceClient
  * DESCRIPTION:
  * This Feign client is used for inter-service communication with
